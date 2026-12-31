@@ -373,6 +373,17 @@ class _OrbArenaPainter extends CustomPainter {
 
 
 
+
+
+
+
+
+
+
+
+
+
+
         ).createShader(Rect.fromCircle(center: ballPos, radius: ballRadius));
       canvas.drawCircle(ballPos, ballRadius, corePaint);
       return;
